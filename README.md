@@ -8,3 +8,20 @@ food_sales_etl/
 ├── main.py              # ไฟล์หลักสำหรับสั่งรัน Pipeline
 ├── requirements.txt     # รายการ Libraries ที่ต้องติดตั้ง
 └── README.md            # คู่มือการใช้งานโปรเจกต์
+
+## SCHEDULE
+```text
+using Crontab
+1.Open Terminal 
+Bash: crontab -e
+
+2.click i and add schedule
+Bash: 0 8 * * /Users/home/Desktop/Food_sales/.venv/bin/python /Users/home/Desktop/Food_sales/src/main.py
+
+3.click ESC and click :wq and then click Enter finish
+
+4.check schedule (open teminal)
+Bash: crontab -l
+
+5.check log (open teminal)
+Bash: log show --predicate 'process == "cron"' --last 5m

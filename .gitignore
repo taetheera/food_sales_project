@@ -1,0 +1,9 @@
+# ไม่เอา Virtual Environment
+.venv/
+venv/
+__pycache__/
+
+*.xlsx
+*.csv
+
+.vscode/

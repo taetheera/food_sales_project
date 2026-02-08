@@ -25,3 +25,9 @@ Bash: crontab -l
 
 5.check log (open teminal)
 Bash: log show --predicate 'process == "cron"' --last 5m
+```
+
+!<img width="345" height="511" alt="image" src="https://github.com/user-attachments/assets/f38e8a05-c993-494d-a08d-5c69c466dd9b" />
+
+
+

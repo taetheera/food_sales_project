@@ -9,7 +9,23 @@ food_sales_etl/
 ├── requirements.txt     # รายการ Libraries ที่ต้องติดตั้ง
 └── README.md            # คู่มือการใช้งานโปรเจกต์
 
-## SCHEDULE
+วิธีการใช้
+1.Prerequisites
+ติดตั้ง Python 3.x
+มีฐานข้อมูล PostgreSQL และสร้าง Database ชื่อ challenge
+ติดตั้ง Libraries ที่จำเป็น:
+Bash: pip install -r requirements.txt
+
+2.Configuration
+แก้ไขไฟล์ config.yaml ให้ตรงกับสภาพแวดล้อม:
+ระบุ user, pass, host ของ PostgreSQL
+ระบุ Path ของไฟล์ Excel ต้นทาง
+
+3.Running the Pipeline
+สั่งรันโปรเจกต์ผ่าน Terminal:
+Bash: python main.py
+
+## Orchestration & Scheduling
 ```text
 using Crontab
 1.Open Terminal 

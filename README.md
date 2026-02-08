@@ -1,6 +1,7 @@
 # Food Sales ETL Pipeline
 
 ## Project Structure
+```text
 food_sales_etl/
 ├── config.yaml          # ไฟล์กำหนดค่าตัวแปรต่างๆ
 ├── cleaner.py           # Logic สำหรับการ Clean และ Transform ข้อมูล (Class-based)

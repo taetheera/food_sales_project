@@ -1,0 +1,10 @@
+database:
+  user: "root"
+  pass: "DataEngineer_2024"
+  host: "localhost"
+  port: 5432
+  name: "challenge"
+
+file_paths:
+  input_excel: "/Users/home/Desktop/Food_sales/data/de_challenge_data.xlsx"
+  sheet_name: "FoodSales"
